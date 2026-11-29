@@ -10,9 +10,9 @@ on:
 
 env:
   IMAGE: ghcr.io/xasxcy/hermes-mem0
-  IMAGE_TAG: 2.2.1-94c3fe9f
+  IMAGE_TAG: 2.2.1-cae3d8cd
   PYTHON_BASE_IMAGE: python:3.12-slim@sha256:dd29372629eeba2dd003fd9e9d35a5b8236c44727875a0364254b5127af88e65
-  MEM0_COMMIT: 94c3fe9f238f3dbf29c9ce98643bd71eb13077cd
+  MEM0_COMMIT: cae3d8cda89437863e047a311688d7f44cceef60
 
 jobs:
   build:
