@@ -4,7 +4,7 @@ FROM ${UV_IMAGE} AS uv
 FROM ${PYTHON_BASE_IMAGE}
 
 ARG HONCHO_REPOSITORY=https://github.com/plastic-labs/honcho.git
-ARG HONCHO_COMMIT=0cd37ddbd88f51cdac7c660d7372f4b2fd40a4b3
+ARG HONCHO_COMMIT=4b06d29949e9ab2a8712669d646f1815257ab27c
 
 COPY --from=uv /uv /bin/uv
 
